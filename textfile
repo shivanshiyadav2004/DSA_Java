@@ -1,0 +1,9 @@
+The 7 DSA Thinking Questions
+
+What is the input?
+What is the output?
+What information do I need to remember while traversing?
+How many variables do I need?
+When should I update those variables?
+Can I dry run it on a small example?
+Now can I write the code?
